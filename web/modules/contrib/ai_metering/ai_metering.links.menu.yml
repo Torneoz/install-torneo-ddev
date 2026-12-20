@@ -20,6 +20,13 @@ ai_metering.settings:
   parent: ai_metering.hub
   weight: 3
 
+ai_metering.log:
+  title: 'AI Usage Log'
+  description: 'Full per-call usage log with filters by provider, model, and period.'
+  route_name: view.ai_usage_log.dashboard
+  parent: ai_metering.hub
+  weight: 4
+
 ai_metering.dashboard:
   title: 'AI Usage by User'
   description: 'Per-user AI token usage and quota for the current month.'

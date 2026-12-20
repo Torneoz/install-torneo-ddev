@@ -20,15 +20,13 @@
     <div class="admin-item__description">{{ 'Token usage, cost, and quota aggregated by role.'|t }}</div>
   </div>
 
-  {% if usage_log_url %}
-    <div class="admin-item">
-      <a href="{{ usage_log_url }}"
-         title="{{ 'Full per-call usage log with filters by provider, model, and period.'|t }}"
-         class="admin-item__link">{{ 'AI Usage Log'|t }}</a>
-      <div class="admin-item__title">{{ 'AI Usage Log'|t }}</div>
-      <div class="admin-item__description">{{ 'Full per-call usage log with filters by provider, model, and period.'|t }}</div>
-    </div>
-  {% endif %}
+  <div class="admin-item">
+    <a href="{{ url('view.ai_usage_log.dashboard') }}"
+       title="{{ 'Full per-call usage log with filters by provider, model, and period.'|t }}"
+       class="admin-item__link">{{ 'AI Usage Log'|t }}</a>
+    <div class="admin-item__title">{{ 'AI Usage Log'|t }}</div>
+    <div class="admin-item__description">{{ 'Full per-call usage log with filters by provider, model, and period.'|t }}</div>
+  </div>
 
   <div class="admin-item">
     <a href="{{ url('ai_metering.settings') }}"

@@ -48,7 +48,6 @@ function ai_metering_theme(): array {
       'variables' => [
         'display_currency' => 'USD',
         'personal_usage_url' => NULL,
-        'usage_log_url' => NULL,
       ],
       'template' => 'ai-metering-hub',
     ],

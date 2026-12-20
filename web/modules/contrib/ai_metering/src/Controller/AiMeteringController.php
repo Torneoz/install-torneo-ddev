@@ -99,7 +99,6 @@ class AiMeteringController extends ControllerBase implements TrustedCallbackInte
       '#theme' => 'ai_metering_hub',
       '#display_currency' => $displayCurrency,
       '#personal_usage_url' => Url::fromRoute('ai_metering.personal_usage_tab', ['user' => $this->currentUser()->id()])->toString(),
-      '#usage_log_url' => $this->resolveLogBaseUrl(),
       '#cache' => [
         // The personal usage link embeds the current user's uid.
         'contexts' => ['user'],
