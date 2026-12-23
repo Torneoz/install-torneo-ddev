@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a2a610d38aba5c86acc090665edbf691",
+    "content-hash": "84f6a599d3d06526516f71249f26fc56",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1812,7 +1812,13 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Torneoz/ai_image_studio.git",
-                "reference": "1d71d8655e95af2ffc02df6d493d1e6e8f765c4b"
+                "reference": "dd0bc4f5158e91cbb399c20775f85ec68acf22f3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Torneoz/ai_image_studio/zipball/dd0bc4f5158e91cbb399c20775f85ec68acf22f3",
+                "reference": "dd0bc4f5158e91cbb399c20775f85ec68acf22f3",
+                "shasum": ""
             },
             "require": {
                 "drupal/ai": "^1.4",
@@ -1839,7 +1845,7 @@
                 "issues": "https://www.drupal.org/project/issues/ai_image_studio",
                 "source": "https://github.com/Torneoz/ai_image_studio"
             },
-            "time": "2026-12-22T07:46:30+00:00"
+            "time": "2026-12-23T05:03:30+00:00"
         },
         {
             "name": "drupal/ai_logging",
