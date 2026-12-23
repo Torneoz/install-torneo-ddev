@@ -5,6 +5,8 @@ php_version: "8.4"
 webserver_type: nginx-fpm
 webimage_extra_packages:
   - ffmpeg
+  - yt-dlp
+  - python3-pip
 xdebug_enabled: false
 additional_hostnames: []
 additional_fqdns: []
