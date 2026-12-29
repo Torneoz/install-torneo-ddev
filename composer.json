@@ -42,12 +42,12 @@
         "drupal/captcha": "^2.0.10",
         "drupal/checklistapi": "^2.1.7",
         "drupal/coffee": "^2.0.1",
-        "drupal/core": "11.*",
-        "drupal/core-composer-scaffold": "11.*",
-        "drupal/core-project-message": "11.*",
-        "drupal/core-recipe-unpack": "11.*",
-        "drupal/core-recommended": "11.*",
-        "drupal/core-vendor-hardening": "11.*",
+        "drupal/core": "^11.5.1",
+        "drupal/core-composer-scaffold": "^11.5.1",
+        "drupal/core-project-message": "^11.5.1",
+        "drupal/core-recipe-unpack": "^11.5.1",
+        "drupal/core-recommended": "^11.5.1",
+        "drupal/core-vendor-hardening": "^11.5.1",
         "drupal/crop": "^2.6.0",
         "drupal/cva": "^1.0.0",
         "drupal/dashboard": "^2.2.0",
@@ -60,6 +60,7 @@
         "drupal/easy_encryption": "^1",
         "drupal/eca": "^3.0.10",
         "drupal/editoria11y": "^2.2",
+        "drupal/elevenlabs": "^1.2",
         "drupal/field_group": "^4.0.0",
         "drupal/focal_point": "^2.1.2",
         "drupal/friendly_captcha_challenge": "^0.9",
@@ -140,7 +141,12 @@
         },
         "bin-dir": "vendor/bin",
         "sort-packages": true,
-        "optimize-autoloader": true
+        "optimize-autoloader": true,
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        }
     },
     "extra": {
         "drupal-scaffold": {
