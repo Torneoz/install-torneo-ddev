@@ -20,5 +20,12 @@ function torneo_ai_harness_theme($existing, $type, $theme, $path): array {
         'groups' => [],
       ],
     ],
+    'torneo_ai_storyboard_home' => [
+      'variables' => [
+        'account_url' => '/',
+        'login_url' => '/',
+        'studio_url' => '/',
+      ],
+    ],
   ];
 }

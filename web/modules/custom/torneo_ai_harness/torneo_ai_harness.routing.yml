@@ -1,0 +1,8 @@
+torneo_ai_harness.home:
+  path: '/studio'
+  defaults:
+    _controller: '\Drupal\torneo_ai_harness\Controller\StudioHomeController::build'
+    _title: 'AI Storyboard Studio'
+  requirements:
+    _access: 'TRUE'
+

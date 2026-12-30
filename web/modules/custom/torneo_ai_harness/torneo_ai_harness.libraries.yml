@@ -3,3 +3,12 @@ projects:
     component:
       css/projects.css: {}
 
+storyboard:
+  css:
+    theme:
+      css/storyboard.css: {}
+  js:
+    js/storyboard.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

@@ -1,6 +1,6 @@
 name: 'Torneo AI Harness'
 type: module
-description: 'Provides dynamic project navigation for the Torneo AI test harness.'
+description: 'Provides the AIIS creative studio and dynamic project navigation.'
 package: 'Torneo AI'
 core_version_requirement: ^11
 dependencies:
